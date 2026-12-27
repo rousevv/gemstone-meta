@@ -1,5 +1,5 @@
-# Gemstone's copy of the version catalog
+# gemstone-meta
 
-Gemstone reads which versions of Minecraft, Java and the mod loaders exist from here. `copy.sh` copies the catalog from [Prism Launcher](https://github.com/PrismLauncher/meta-launcher), whose contributors make it, along with the few files on Prism's server that it links to.
+A copy of [Prism Launcher's metadata](https://github.com/PrismLauncher/meta-launcher) for [Gemstone](https://gemstone.rousev.com). It lists every version of Minecraft, the mod loaders and Java, and where to download them.
 
-GitHub runs it every three hours. It checks every file first, so a broken catalog never replaces a good one. If Prism's copy goes away, this one stays as it was.
+Updates every 3 hours.
